@@ -1,3 +1,4 @@
+//Trabalho feito por Lorenzo Munin Buono (RA: 2033), Enzo Cossubo Nunes(RA: 2031) e Gustavo Gonçalves Aprile(RA: 2039)
 #include "lista.h"
 #include "no.h"
 
